@@ -1,4 +1,3 @@
-## Issue Posting
 [@Value를 통해서 프로퍼티가 주입되지 않는 현상](https://clover-behind-notebook.tistory.com/entry/Value%EB%A5%BC-%ED%86%B5%ED%95%B4%EC%84%9C-%ED%94%84%EB%A1%9C%ED%8D%BC%ED%8B%B0%EA%B0%80-%EC%A3%BC%EC%9E%85%EB%90%98%EC%A7%80-%EC%95%8A%EB%8A%94-%ED%98%84%EC%83%81)
 
 [javax.servlet.ServletException: Circular view path](https://clover-behind-notebook.tistory.com/entry/javaxservletServletException-Circular-view-path)
