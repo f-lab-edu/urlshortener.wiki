@@ -7,3 +7,5 @@
 [mockMvc nestedServletException](https://clover-behind-notebook.tistory.com/entry/mockMvc-nestedServletException)
 
 [UUID로 알게 된 "의존성 주입은 테스트를 쉽게 한다"는 의미](https://clover-behind-notebook.tistory.com/entry/UUID%EB%A1%9C-%EC%95%8C%EA%B2%8C-%EB%90%9C-%EC%9D%98%EC%A1%B4%EC%84%B1-%EC%A3%BC%EC%9E%85%EC%9D%80-%ED%85%8C%EC%8A%A4%ED%8A%B8%EB%A5%BC-%EC%89%BD%EA%B2%8C-%ED%95%9C%EB%8B%A4%EB%8A%94-%EC%9D%98%EB%AF%B8)
+
+[병렬 테스트와 @DirtiesContext 이슈](https://clover-behind-notebook.tistory.com/entry/parallel-test-and-dirtiescontext-issues)
